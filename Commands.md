@@ -16,14 +16,14 @@ _Note: This mod does not have any integration with permission mods yet. If this 
 
 | Command | Arguments (Is required?, Type of argument) | Description |
 |---------|-----------|-------------|
-| `/ccm  <menuId>`  | - `menuId` (Required, String) The ID of the menu you want to open<br> | Opens the specified Custom Chest Menu |
+| `/ccm open <menuId>`  | - `menuId` (Required, String) The ID of the menu you want to open<br> | Opens the specified Custom Chest Menu |
 
 
 <br>
 
 ---
 
-### Page Change log
+**Page Change log**
 
 | Version/Date | Change | 
 |-------|-------|
